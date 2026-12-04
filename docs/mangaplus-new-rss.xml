@@ -5,20 +5,34 @@
   <link>https://mangaplus.shueisha.co.jp/</link>
   <description>RSS filtrado solo para nuevos estrenos (capítulos #001-#004 o One-shot)</description>
   <language>es</language>
-  <lastBuildDate>Thu, 03 Dec 2026 01:00:14 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 01:52:39 GMT</lastBuildDate>
   
     <item>
-      <title><![CDATA[Radio Outbreak - #001]]></title>
+      <title><![CDATA[DIGIMON EGGS - #003]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100838</link>
+      <guid isPermaLink="false"><![CDATA[DIGIMON EGGS - #003]]></guid>
+      <pubDate>Fri, 04 Dec 2026 01:52:39 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100838/title_thumbnail_portrait_list/620934.avif?hash=F5LMiUtVgAjKiqiHta9UyQ&expires=2145884400" /><br/>[#003] Read the Manga DIGIMON EGGS by Ayumu Minato / Akiyoshi Hongo for free!]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Very Very Scaredy Bad Party Night - One-shot]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100876</link>
+      <guid isPermaLink="false"><![CDATA[Very Very Scaredy Bad Party Night - One-shot]]></guid>
+      <pubDate>Fri, 04 Dec 2026 01:52:39 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100876/title_thumbnail_portrait_list/631529.avif?hash=v9MM7INRuqc8cGDVKT0O8Q&expires=2145884400" /><br/>[One-shot] Read the Manga Very Very Scaredy Bad Party Night by ITTOKAN for free!]]></description>
+    </item>
+    <item>
+      <title><![CDATA[NEWRadio Outbreak - #001]]></title>
       <link>https://mangaplus.shueisha.co.jp/titles/100869</link>
-      <guid isPermaLink="false"><![CDATA[Radio Outbreak - #001]]></guid>
-      <pubDate>Thu, 03 Dec 2026 01:00:14 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100869/title_thumbnail_main/631277.avif?hash=Way4CvQ-W2wPwR213TkIrQ&expires=2145884400" /><br/>[#001] Read the Manga Radio Outbreak by Kentaro Mikashima for free!]]></description>
+      <guid isPermaLink="false"><![CDATA[NEWRadio Outbreak - #001]]></guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100869/title_thumbnail_portrait_list/631280.avif?hash=EyALGwh7ozl9zMSWeXZjXg&expires=2145884400" /><br/>[#001] Read the Manga Radio Outbreak by Kentaro Mikashima for free!]]></description>
     </item>
     <item>
       <title><![CDATA[Letting Go - One-shot]]></title>
       <link>https://mangaplus.shueisha.co.jp/titles/100875</link>
       <guid isPermaLink="false"><![CDATA[Letting Go - One-shot]]></guid>
-      <pubDate>Thu, 03 Dec 2026 01:00:14 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100875/title_thumbnail_portrait_list/631208.avif?hash=cl8khjf7ZgDHNQ9120E5Vg&expires=2145884400" /><br/>[One-shot] Read the Manga Letting Go by MICHIRO HASHIMOTO for free!]]></description>
     </item>
     <item>
@@ -55,13 +69,6 @@
       <guid isPermaLink="false"><![CDATA[Legend of the Harem Hero - #002]]></guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100859/title_thumbnail_portrait_list/629870.avif?hash=WVkNKe7_DPimO3rpjFMgOw&expires=2145884400" /><br/>[#002] Read the Manga Legend of the Harem Hero by Natsuna Tsunatsu / Toshihiro Chigusa for free!]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Kill-the-Cheater Alliance - One-shot]]></title>
-      <link>https://mangaplus.shueisha.co.jp/titles/100874</link>
-      <guid isPermaLink="false"><![CDATA[The Kill-the-Cheater Alliance - One-shot]]></guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100874/title_thumbnail_portrait_list/630482.avif?hash=EJfm3ndp5n3SEyVrIjE8rA&expires=2145884400" /><br/>[One-shot] Read the Manga The Kill-the-Cheater Alliance by NOA HAMACHI for free!]]></description>
     </item>
 </channel>
 </rss>
