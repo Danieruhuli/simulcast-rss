@@ -5,14 +5,28 @@
   <link>https://mangaplus.shueisha.co.jp/</link>
   <description>RSS filtrado solo para nuevos estrenos (capítulos #001-#004 o One-shot)</description>
   <language>es</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:04:33 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 20:00:55 GMT</lastBuildDate>
   
+    <item>
+      <title><![CDATA[Phantasma Lily - #003]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100857</link>
+      <guid isPermaLink="false"><![CDATA[Phantasma Lily - #003]]></guid>
+      <pubDate>Sat, 05 Dec 2026 20:00:55 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100857/title_thumbnail_portrait_list/628622.avif?hash=nBBNOhAcUD71GKgVzutsOw&expires=2145884400" /><br/>[#003] Read the Manga Phantasma Lily by Nogomi Okayama / Kudari Sawakita for free!]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Ravenous Train - One-shot]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100877</link>
+      <guid isPermaLink="false"><![CDATA[The Ravenous Train - One-shot]]></guid>
+      <pubDate>Sat, 05 Dec 2026 20:00:55 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100877/title_thumbnail_portrait_list/631973.avif?hash=wjMTTtfJmVVOwtr0OYYjRw&expires=2145884400" /><br/>[One-shot] Read the Manga The Ravenous Train by IREISHI ISHIKAWA for free!]]></description>
+    </item>
     <item>
       <title><![CDATA[Legend of the Harem Hero - #003]]></title>
       <link>https://mangaplus.shueisha.co.jp/titles/100859</link>
       <guid isPermaLink="false"><![CDATA[Legend of the Harem Hero - #003]]></guid>
-      <pubDate>Sat, 05 Dec 2026 12:04:33 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100859/title_thumbnail_main/629867.avif?hash=C94RbaTFJ9_X5joyzoHwAw&expires=2145884400" /><br/>[#003] Read the Manga Legend of the Harem Hero by Natsuna Tsunatsu / Toshihiro Chigusa for free!]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100859/title_thumbnail_portrait_list/629870.avif?hash=WVkNKe7_DPimO3rpjFMgOw&expires=2145884400" /><br/>[#003] Read the Manga Legend of the Harem Hero by Natsuna Tsunatsu / Toshihiro Chigusa for free!]]></description>
     </item>
     <item>
       <title><![CDATA[DIGIMON EGGS - #003]]></title>
@@ -62,13 +76,6 @@
       <guid isPermaLink="false"><![CDATA[Jan Is in Danger! - #003]]></guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100858/title_thumbnail_portrait_list/628640.avif?hash=FsItFwzrDUWhKrv_frIaEw&expires=2145884400" /><br/>[#003] Read the Manga Jan Is in Danger!  by Ryo Nakama for free!]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Phantasma Lily - #002]]></title>
-      <link>https://mangaplus.shueisha.co.jp/titles/100857</link>
-      <guid isPermaLink="false"><![CDATA[Phantasma Lily - #002]]></guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100857/title_thumbnail_portrait_list/628622.avif?hash=nBBNOhAcUD71GKgVzutsOw&expires=2145884400" /><br/>[#002] Read the Manga Phantasma Lily by Nogomi Okayama / Kudari Sawakita for free!]]></description>
     </item>
 </channel>
 </rss>
