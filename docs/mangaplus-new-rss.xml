@@ -5,14 +5,28 @@
   <link>https://mangaplus.shueisha.co.jp/</link>
   <description>RSS filtrado solo para nuevos estrenos (capítulos #001-#004 o One-shot)</description>
   <language>es</language>
-  <lastBuildDate>Fri, 11 Dec 2026 00:51:22 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 15:58:53 GMT</lastBuildDate>
   
     <item>
-      <title><![CDATA[OKA-LOVE~Hasuna Okano's Lovely Life~ - #001]]></title>
+      <title><![CDATA[MCD: Magical Crime Department - #001]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100882</link>
+      <guid isPermaLink="false"><![CDATA[MCD: Magical Crime Department - #001]]></guid>
+      <pubDate>Fri, 11 Dec 2026 15:58:53 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100882/title_thumbnail_main/632363.avif?hash=WDTZuU5tyvuxfS1aRrkcFQ&expires=2145884400" /><br/>[#001] Read the Manga MCD: Magical Crime Department by Daisuke Miyata for free!]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Legend of the Harem Hero - #004]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100859</link>
+      <guid isPermaLink="false"><![CDATA[Legend of the Harem Hero - #004]]></guid>
+      <pubDate>Fri, 11 Dec 2026 15:58:53 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100859/title_thumbnail_portrait_list/629870.avif?hash=WVkNKe7_DPimO3rpjFMgOw&expires=2145884400" /><br/>[#004] Read the Manga Legend of the Harem Hero by Natsuna Tsunatsu / Toshihiro Chigusa for free!]]></description>
+    </item>
+    <item>
+      <title><![CDATA[NEWOKA-LOVE~Hasuna Okano's Lovely Life~ - #001]]></title>
       <link>https://mangaplus.shueisha.co.jp/titles/100881</link>
-      <guid isPermaLink="false"><![CDATA[OKA-LOVE~Hasuna Okano's Lovely Life~ - #001]]></guid>
-      <pubDate>Fri, 11 Dec 2026 00:51:22 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100881/title_thumbnail_main/632177.avif?hash=6DMWgZ-6GD1qzImu_PglNw&expires=2145884400" /><br/>[#001] Read the Manga OKA-LOVE~Hasuna Okano's Lovely Life~ by Fusedy for free!]]></description>
+      <guid isPermaLink="false"><![CDATA[NEWOKA-LOVE~Hasuna Okano's Lovely Life~ - #001]]></guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100881/title_thumbnail_portrait_list/632180.avif?hash=-TtiLtyuvxbjcO3ukLJc_w&expires=2145884400" /><br/>[#001] Read the Manga OKA-LOVE~Hasuna Okano's Lovely Life~ by Fusedy for free!]]></description>
     </item>
     <item>
       <title><![CDATA[Radio Outbreak - #002]]></title>
@@ -62,13 +76,6 @@
       <guid isPermaLink="false"><![CDATA[The Ravenous Train - One-shot]]></guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100877/title_thumbnail_portrait_list/631973.avif?hash=wjMTTtfJmVVOwtr0OYYjRw&expires=2145884400" /><br/>[One-shot] Read the Manga The Ravenous Train by IREISHI ISHIKAWA for free!]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Legend of the Harem Hero - #003]]></title>
-      <link>https://mangaplus.shueisha.co.jp/titles/100859</link>
-      <guid isPermaLink="false"><![CDATA[Legend of the Harem Hero - #003]]></guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100859/title_thumbnail_portrait_list/629870.avif?hash=WVkNKe7_DPimO3rpjFMgOw&expires=2145884400" /><br/>[#003] Read the Manga Legend of the Harem Hero by Natsuna Tsunatsu / Toshihiro Chigusa for free!]]></description>
     </item>
 </channel>
 </rss>
