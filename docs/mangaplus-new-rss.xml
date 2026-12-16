@@ -5,8 +5,15 @@
   <link>https://mangaplus.shueisha.co.jp/</link>
   <description>RSS filtrado solo para nuevos estrenos (capítulos #001-#004 o One-shot)</description>
   <language>es</language>
-  <lastBuildDate>Wed, 16 Dec 2026 07:22:13 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 18:08:02 GMT</lastBuildDate>
   
+    <item>
+      <title><![CDATA[Radio Outbreak - #003]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100869</link>
+      <guid isPermaLink="false"><![CDATA[Radio Outbreak - #003]]></guid>
+      <pubDate>Wed, 16 Dec 2026 18:08:02 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100869/title_thumbnail_portrait_list/631280.avif?hash=EyALGwh7ozl9zMSWeXZjXg&expires=2145884400" /><br/>[#003] Read the Manga Radio Outbreak by Kentaro Mikashima for free!]]></description>
+    </item>
     <item>
       <title><![CDATA[NEWLove’s a Fanfare! - #001]]></title>
       <link>https://mangaplus.shueisha.co.jp/titles/100883</link>
@@ -48,13 +55,6 @@
       <guid isPermaLink="false"><![CDATA[NEWOKA-LOVE~Hasuna Okano's Lovely Life~ - #001]]></guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100881/title_thumbnail_portrait_list/632180.avif?hash=-TtiLtyuvxbjcO3ukLJc_w&expires=2145884400" /><br/>[#001] Read the Manga OKA-LOVE~Hasuna Okano's Lovely Life~ by Fusedy for free!]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Radio Outbreak - #002]]></title>
-      <link>https://mangaplus.shueisha.co.jp/titles/100869</link>
-      <guid isPermaLink="false"><![CDATA[Radio Outbreak - #002]]></guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100869/title_thumbnail_portrait_list/631280.avif?hash=EyALGwh7ozl9zMSWeXZjXg&expires=2145884400" /><br/>[#002] Read the Manga Radio Outbreak by Kentaro Mikashima for free!]]></description>
     </item>
 </channel>
 </rss>
