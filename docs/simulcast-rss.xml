@@ -5,7 +5,7 @@
   <link>https://www.crunchyroll.com/es/releasecalendar</link>
   <description>Lista RSS de estrenos en Crunchyroll</description>
   <language>es</language>
-  <lastBuildDate>Wed, 16 Dec 2026 18:08:02 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 04:43:49 GMT</lastBuildDate>
   <item>
     <title><![CDATA[A Returner's Magic Should Be Special - S2: 19-20 (ES)]]></title>
     <link>https://www.crunchyroll.com/es/watch/GE00384067ES419/awakening</link>
@@ -24,6 +24,13 @@
     <title><![CDATA[A Returner's Magic Should Be Special - S2: 23 (EN, PT, JA)]]></title>
     <link>https://www.crunchyroll.com/es/watch/GE00384071JAJP/mother-worm</link>
     <guid isPermaLink="false">GE00384071JAJP/mother-worm</guid>
+    <pubDate>Wed, 16 Dec 2026 17:15:00 GMT</pubDate>
+    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/d90243cccdc51957ff4fe8ee7f4c5a72.png" /><br/>Ver A Returner's Magic Should Be Special, Temporada 2, episodio 23, Idiomas de audio: EN, PT, JA, Estreno 18 de 18]]></description>
+  </item>
+  <item>
+    <title><![CDATA[A Returner's Magic Should Be Special - S2: 23 (EN, PT, JA)]]></title>
+    <link>https://www.crunchyroll.com/es/watch/GE00384071ENUS/mother-worm</link>
+    <guid isPermaLink="false">GE00384071ENUS/mother-worm</guid>
     <pubDate>Wed, 16 Dec 2026 17:15:00 GMT</pubDate>
     <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/d90243cccdc51957ff4fe8ee7f4c5a72.png" /><br/>Ver A Returner's Magic Should Be Special, Temporada 2, episodio 23, Idiomas de audio: EN, PT, JA, Estreno 18 de 18]]></description>
   </item>
@@ -488,13 +495,6 @@
     <guid isPermaLink="false">GE00384158THTH/ill-set-you-free</guid>
     <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
     <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/4ff330ede39d15a798e20a204ddca57c.png" /><br/>Ver Firefly Wedding, Temporada 1, episodio 4, Idiomas de audio: TH, Estreno 11 de 11]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Please Excuse My Younger Brothers - S1: 23 (JA)]]></title>
-    <link>https://www.crunchyroll.com/es/watch/GE00379532JAJP/episode-23</link>
-    <guid isPermaLink="false">GE00379532JAJP/episode-23</guid>
-    <pubDate>Fri, 11 Dec 2026 16:30:00 GMT</pubDate>
-    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/3dd23ec0159f7f43c3d87dd1f67d5606.png" /><br/>Ver Please Excuse My Younger Brothers, Temporada 1, episodio 23, Idiomas de audio: JA, Estreno 9 de 11]]></description>
   </item>
 </channel>
 </rss>
