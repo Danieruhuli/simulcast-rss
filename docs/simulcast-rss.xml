@@ -5,7 +5,7 @@
   <link>https://www.crunchyroll.com/es/releasecalendar</link>
   <description>Lista RSS de estrenos en Crunchyroll</description>
   <language>es</language>
-  <lastBuildDate>Sat, 19 Dec 2026 19:52:55 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 22:43:36 GMT</lastBuildDate>
   <item>
     <title><![CDATA[Dreamland - S1: 10 (EN, FR)]]></title>
     <link>https://www.crunchyroll.com/es/watch/GE00384154FRFR/burning-man</link>
@@ -26,6 +26,13 @@
     <guid isPermaLink="false">GE00389781JAJP/trust</guid>
     <pubDate>Sat, 19 Dec 2026 18:00:00 GMT</pubDate>
     <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/028f6d85a2cfd2268bc22cc381f13c5f.png" /><br/>Ver Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!, Temporada 1, episodio 12, Idiomas de audio: JA, Estreno 26 de 26]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Dreamland - S1: 10 (EN, FR)]]></title>
+    <link>https://www.crunchyroll.com/es/watch/GE00384154ENUS/burning-man</link>
+    <guid isPermaLink="false">GE00384154ENUS/burning-man</guid>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 GMT</pubDate>
+    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/e296870a68b37280042804671c174bbe.png" /><br/>Ver Dreamland, Temporada 1, episodio 10, Idiomas de audio: EN, FR, Estreno 24 de 26]]></description>
   </item>
   <item>
     <title><![CDATA[HORROR COLLECTOR - S1: 9 (EN)]]></title>
@@ -109,7 +116,7 @@
     <link>https://www.crunchyroll.com/es/watch/GE00384106TAIN/the-goddess-pawn-appeared</link>
     <guid isPermaLink="false">GE00384106TAIN/the-goddess-pawn-appeared</guid>
     <pubDate>Sat, 19 Dec 2026 13:30:00 GMT</pubDate>
-    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/c1be9d9ffc8bb5b6cb2272edb511b379.png" /><br/>Ver A Wild Last Boss Appeared!, Temporada 2, episodio 10, Idiomas de audio: DE, HI, TA, TE, Estreno 13 de 20]]></description>
+    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/c1be9d9ffc8bb5b6cb2272edb511b379.png" /><br/>Ver A Wild Last Boss Appeared!, Temporada 2, episodio 10, Idiomas de audio: DE, HI, TA, TE, Estreno 13 de 26]]></description>
   </item>
   <item>
     <title><![CDATA[A Wild Last Boss Appeared! - S2: 10 (DE, HI, TE, TA)]]></title>
@@ -488,13 +495,6 @@
     <guid isPermaLink="false">GE00385662ENUS/feelings-towards-doubles</guid>
     <pubDate>Wed, 16 Dec 2026 16:30:00 GMT</pubDate>
     <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/fab060db742d74d0e3be3564fb2eda1f.png" /><br/>Ver The Prince of Tennis II U-17 World Cup, Temporada 8, episodio 10, Idiomas de audio: EN, Estreno 14 de 18]]></description>
-  </item>
-  <item>
-    <title><![CDATA[The Prince of Tennis II U-17 World Cup - S8: 12 (JA)]]></title>
-    <link>https://www.crunchyroll.com/es/watch/GE00385664JAJP/the-last-member</link>
-    <guid isPermaLink="false">GE00385664JAJP/the-last-member</guid>
-    <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/f2cba9e80d6ccc26f49486510b05099c.png" /><br/>Ver The Prince of Tennis II U-17 World Cup, Temporada 8, episodio 12, Idiomas de audio: JA, Estreno 13 de 18]]></description>
   </item>
 </channel>
 </rss>
