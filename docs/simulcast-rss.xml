@@ -5,7 +5,14 @@
   <link>https://www.crunchyroll.com/es/releasecalendar</link>
   <description>Lista RSS de estrenos en Crunchyroll</description>
   <language>es</language>
-  <lastBuildDate>Sat, 19 Dec 2026 22:43:36 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:36:48 GMT</lastBuildDate>
+  <item>
+    <title><![CDATA[Star Detective Precure! - S1: 46 (JA)]]></title>
+    <link>https://www.crunchyroll.com/es/watch/GE00369501JAJP/episode-46</link>
+    <guid isPermaLink="false">GE00369501JAJP/episode-46</guid>
+    <pubDate>Sun, 20 Dec 2026 01:30:00 GMT</pubDate>
+    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/47409cc6d157b481f2ec50f03ff4ac6e.png" /><br/>Ver Star Detective Precure!, Temporada 1, episodio 46, Idiomas de audio: JA]]></description>
+  </item>
   <item>
     <title><![CDATA[Dreamland - S1: 10 (EN, FR)]]></title>
     <link>https://www.crunchyroll.com/es/watch/GE00384154FRFR/burning-man</link>
@@ -52,6 +59,13 @@
     <title><![CDATA[Magical Explorer - S1: 13 (EN, JA)]]></title>
     <link>https://www.crunchyroll.com/es/watch/GE00389431JAJP/the-man-wholl-become-the-strongest</link>
     <guid isPermaLink="false">GE00389431JAJP/the-man-wholl-become-the-strongest</guid>
+    <pubDate>Sat, 19 Dec 2026 16:30:00 GMT</pubDate>
+    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/5196e8bb57ed953b4c89f436be746898.png" /><br/>Ver Magical Explorer, Temporada 1, episodio 13, Idiomas de audio: EN, JA, Estreno 21 de 26]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Magical Explorer - S1: 13 (EN, JA)]]></title>
+    <link>https://www.crunchyroll.com/es/watch/GE00389431ENUS/the-man-wholl-become-the-strongest</link>
+    <guid isPermaLink="false">GE00389431ENUS/the-man-wholl-become-the-strongest</guid>
     <pubDate>Sat, 19 Dec 2026 16:30:00 GMT</pubDate>
     <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/5196e8bb57ed953b4c89f436be746898.png" /><br/>Ver Magical Explorer, Temporada 1, episodio 13, Idiomas de audio: EN, JA, Estreno 21 de 26]]></description>
   </item>
@@ -481,20 +495,6 @@
     <guid isPermaLink="false">GE00384071ENUS/mother-worm</guid>
     <pubDate>Wed, 16 Dec 2026 17:15:00 GMT</pubDate>
     <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/d90243cccdc51957ff4fe8ee7f4c5a72.png" /><br/>Ver A Returner's Magic Should Be Special, Temporada 2, episodio 23, Idiomas de audio: EN, PT, JA, Estreno 18 de 18]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Dandivine - S1: 11 (JA)]]></title>
-    <link>https://www.crunchyroll.com/es/watch/GE00389710JAJP/found-resolve</link>
-    <guid isPermaLink="false">GE00389710JAJP/found-resolve</guid>
-    <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/23e1377f2447a4c9cac68ad87cc6f0d1.png" /><br/>Ver Dandivine, Temporada 1, episodio 11, Idiomas de audio: JA, Estreno 15 de 18]]></description>
-  </item>
-  <item>
-    <title><![CDATA[The Prince of Tennis II U-17 World Cup - S8: 10 (EN)]]></title>
-    <link>https://www.crunchyroll.com/es/watch/GE00385662ENUS/feelings-towards-doubles</link>
-    <guid isPermaLink="false">GE00385662ENUS/feelings-towards-doubles</guid>
-    <pubDate>Wed, 16 Dec 2026 16:30:00 GMT</pubDate>
-    <description><![CDATA[<img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=70%2Cwidth=320%2Cheight=180/catalog/crunchyroll/fab060db742d74d0e3be3564fb2eda1f.png" /><br/>Ver The Prince of Tennis II U-17 World Cup, Temporada 8, episodio 10, Idiomas de audio: EN, Estreno 14 de 18]]></description>
   </item>
 </channel>
 </rss>
