@@ -5,8 +5,15 @@
   <link>https://mangaplus.shueisha.co.jp/</link>
   <description>RSS filtrado solo para nuevos estrenos (capítulos #001-#004 o One-shot)</description>
   <language>es</language>
-  <lastBuildDate>Tue, 22 Dec 2026 22:29:31 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 16:46:13 GMT</lastBuildDate>
   
+    <item>
+      <title><![CDATA[Radio Outbreak - #004]]></title>
+      <link>https://mangaplus.shueisha.co.jp/titles/100869</link>
+      <guid isPermaLink="false"><![CDATA[Radio Outbreak - #004]]></guid>
+      <pubDate>Wed, 23 Dec 2026 16:46:12 GMT</pubDate>
+      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100869/title_thumbnail_portrait_list/631280.avif?hash=EyALGwh7ozl9zMSWeXZjXg&expires=2145884400" /><br/>[#004] Read the Manga Radio Outbreak by Kentaro Mikashima for free!]]></description>
+    </item>
     <item>
       <title><![CDATA[NEWThe Thief and the Grand Priestess - One-shot]]></title>
       <link>https://mangaplus.shueisha.co.jp/titles/100884</link>
@@ -62,13 +69,6 @@
       <guid isPermaLink="false"><![CDATA[OKA-LOVE~Hasuna Okano's Lovely Life~ - #002]]></guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100881/title_thumbnail_portrait_list/632180.avif?hash=-TtiLtyuvxbjcO3ukLJc_w&expires=2145884400" /><br/>[#002] Read the Manga OKA-LOVE~Hasuna Okano's Lovely Life~ by Fusedy for free!]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Radio Outbreak - #003]]></title>
-      <link>https://mangaplus.shueisha.co.jp/titles/100869</link>
-      <guid isPermaLink="false"><![CDATA[Radio Outbreak - #003]]></guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<img src="https://jumpg-assets.tokyo-cdn.com/secure/title/100869/title_thumbnail_portrait_list/631280.avif?hash=EyALGwh7ozl9zMSWeXZjXg&expires=2145884400" /><br/>[#003] Read the Manga Radio Outbreak by Kentaro Mikashima for free!]]></description>
     </item>
 </channel>
 </rss>
